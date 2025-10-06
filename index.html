@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Velha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 id="titulo">Bem Vindo ao Jogo da Velha !</h1>
+
+    <div class="jogo">
+
+        
+
+        <div class="linha">
+            <div class="bloco" id="bloco1">
+                <button class = "teste" onclick="eliminarBloco(0)" disabled>
+                    
+                </button>
+            </div>
+            <div class="bloco" id="bloco2">
+                <button class = "teste" onclick="eliminarBloco(1)" disabled>
+                    
+                </button>
+            </div>
+            <div class="bloco" id="bloco3">
+                <button class = "teste" onclick="eliminarBloco(2)" disabled>
+                    
+                </button>
+            </div>
+        </div>
+
+        <div class="linha">
+            <div class="bloco" id="bloco4">
+                <button class = "teste" onclick="eliminarBloco(3)" disabled>
+                    
+                </button>
+            </div>
+            <div class="bloco" id="bloco5">
+                <button class = "teste" onclick="eliminarBloco(4)" disabled>
+                    
+                </button>
+            </div>
+            <div class="bloco" id="bloco6">
+                <button class = "teste" onclick="eliminarBloco(5)" disabled> 
+                    
+                </button>
+            </div>
+        </div>
+
+        <div class="linha">
+            <div class="bloco" id="bloco7">
+                <button  class = "teste" onclick="eliminarBloco(6)" disabled>
+                    
+                </button>
+            </div>
+            <div class="bloco" id="bloco8">
+                <button class = "teste" onclick="eliminarBloco(7)" disabled>
+                    
+                </button>
+            </div>
+            <div class="bloco" id="bloco9">
+                <button class = "teste" onclick="eliminarBloco(8)" disabled>
+                    
+                </button>
+            </div>
+        </div>
+        
+        <div id="start">
+
+            <br>
+            <br>
+            <button onclick="começar()">Começar!</button>
+
+        </div>
+
+        <div id="reinicia">
+
+            <br>
+            <br>
+            <button onclick="reinicia()" disabled hidden>Recomeçar?</button>
+
+        </div>
+
+
+
+
+
+
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
